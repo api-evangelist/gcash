@@ -72,9 +72,10 @@ GCash (operated by Mynt / G-Xchange, Inc.) is the Philippines' largest mobile wa
 
 Everything profiled for GCash is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/gcash/](https://apis.io/providers/gcash/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [GCash Mini Program Open API](https://apis.io/apis/gcash/gcash-mini-program-open-api/) — Merchant-facing payment API for GCash mini programs — cashier payment, payment inquiry, refund and refund inquiry, plus OAuth2 user authorization (authCode…
+- [GCash API](https://apis.io/apis/gcash/gcash-api/) — GCash API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-09); not the provider's own document.
 
 ### Published properties
 
@@ -92,19 +93,42 @@ Model Context Protocol servers that expose the API to agents.
 
 - [gcash](https://apis.io/servers/gcash/gcash/)
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PostV1AuthorizationsApplytokenRequest](https://apis.io/schemas/gcash/gcash-post-v1-authorizations-applytoken-request/)
+- [PostV1AuthorizationsApplytokenResponse](https://apis.io/schemas/gcash/gcash-post-v1-authorizations-applytoken-response/)
+- [PostV1PaymentsPayRequest](https://apis.io/schemas/gcash/gcash-post-v1-payments-pay-request/)
+- [PostV1PaymentsPayResponse](https://apis.io/schemas/gcash/gcash-post-v1-payments-pay-response/)
+- [PostV1PaymentsRefundRequest](https://apis.io/schemas/gcash/gcash-post-v1-payments-refund-request/)
+- [PostV1PaymentsRefundResponse](https://apis.io/schemas/gcash/gcash-post-v1-payments-refund-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Gcash Context](https://apis.io/jsonld/gcash/gcash-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [GCash API Rules](https://apis.io/rules/gcash/gcash-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Gcash Authentication](https://apis.io/security/gcash/gcash-authentication/)
-- [Gcash Domain Security](https://apis.io/security/gcash/gcash-domain-security/)
-- [Gcash Vulnerability Disclosure](https://apis.io/security/gcash/gcash-vulnerability-disclosure/)
+- [GCash Authentication](https://apis.io/security/gcash/gcash-authentication/)
+- [GCash Domain Security](https://apis.io/security/gcash/gcash-domain-security/)
+- [GCash Vulnerability Disclosure](https://apis.io/security/gcash/gcash-vulnerability-disclosure/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://new.gcash.com/)
+- [Website](https://gcash.com/)
 - [Documentation](https://miniprogram.gcash.com/docs/miniprogram_gcash/mpdev/openapi_overview)
 - [Getting started](https://miniprogram.gcash.com/docs/miniprogram_gcash/mpdev/developer-guide)
 - [API reference](https://miniprogram.gcash.com/docs/miniprogram_gcash/mpdev/api_api-reference)
@@ -115,18 +139,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 35.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 39.0 |
 | Contract governance | 4.5 |
-| Operational transparency | 18.4 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 21.1 |
+| Access clarity | 29.8 |
 
-**Agent readiness 25.9** — agent-aware
+**Agent readiness 25.4** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -139,7 +163,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -149,6 +173,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.7** — Payments
 
