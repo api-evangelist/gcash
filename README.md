@@ -124,6 +124,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [GCash Domain Security](https://apis.io/security/gcash/gcash-domain-security/)
 - [GCash Vulnerability Disclosure](https://apis.io/security/gcash/gcash-vulnerability-disclosure/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [GCash Plans Pricing](https://apis.io/plans/gcash/gcash-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
